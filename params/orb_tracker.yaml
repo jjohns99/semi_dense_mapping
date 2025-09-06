@@ -1,0 +1,21 @@
+
+img_w: 640
+img_h: 480
+img_topic: "/camera/color/image_raw"
+pub_draw_feats: true
+
+part_w: 5
+part_h: 4
+
+orb:
+  nfeatures: 200
+  scale_factor: 1.2
+  nlevels: 8
+  edge_threshold: 31
+
+flann:
+  table_number: 6
+  key_size: 12
+  multi_probe_level: 1
+  checks: 50
+  

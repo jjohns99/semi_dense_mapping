@@ -1,0 +1,9 @@
+<launch>
+
+    <rosparam command="load" file="$(find semi_dense_mapping)/params/klt_tracker.yaml"/>
+    <rosparam command="load" file="$(find semi_dense_mapping)/params/realsense_d435i.yaml"/>
+    <node name="klt_feature_tracker" pkg="semi_dense_mapping" type="feature_tracker" output="screen"/>
+    <node name="depth_estimator" pkg="semi_dense_mapping" type="depth_estimator" output="screen"/>
+
+
+</launch>

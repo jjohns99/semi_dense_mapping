@@ -1,0 +1,6 @@
+<launch>
+
+    <rosparam command="load" file="$(find semi_dense_mapping)/params/orb_tracker.yaml"/>
+    <node name="feature_tracker" pkg="semi_dense_mapping" type="feature_tracker" output="screen"/>
+
+</launch>

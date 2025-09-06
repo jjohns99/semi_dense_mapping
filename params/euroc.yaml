@@ -1,0 +1,18 @@
+distortion_parameters:
+  k1: -2.917e-01
+  k2: 8.228e-02
+  p1: 5.333e-05
+  p2: -1.578e-04
+
+projection_parameters:
+  fx: 4.616e+02
+  fy: 4.603e+02
+  cx: 3.630e+02
+  cy: 2.481e+02
+
+GF2T:
+  max_corners: 500
+  min_distance: 10
+
+show_flow: True
+image_topic: "cam0/image_raw"

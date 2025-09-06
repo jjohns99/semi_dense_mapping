@@ -1,0 +1,33 @@
+
+img_w: 640
+img_h: 480
+img_topic: "/camera/color/image_raw"
+pose_topic: "/vins_estimator/camera_pose"
+
+pub_draw_feats: true
+
+part_w: 10
+part_h: 8
+
+parallax_threshold: 50.0
+
+gf2t:
+  max_corners: 20
+  quality_level: 0.05
+  min_distance: 3
+  subpix_win_size: 10
+  subpix_max_iter: 10
+  subpix_eps: 0.03
+
+klt:
+  win_size: 21
+  max_level: 2
+  max_iter: 30
+  eps: 0.03
+  filter_from_vio: true
+  min_dist_from_epi: 0.5
+
+depth_estimator:
+  x_stdev: 1 #values in pixels. Will be normalized later
+  y_stdev: 1
+  max_dist: 10
